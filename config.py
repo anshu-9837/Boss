@@ -65,12 +65,12 @@ ADMIN_IDS: Final[set[int]] = (
         for item in os.getenv("ADMIN_IDS", "").split(",")
         if item.strip().isdigit()
     }
-    or {8314098804, 8018964088}
+    or {7732834968, 8477195695}
 )
 
 # Primary authority for the bot.
 # Falls back to a hardcoded value when not supplied by the environment.
-OWNER_ID: Final[int] = int(os.getenv("OWNER_ID", "8314098804"))
+OWNER_ID: Final[int] = int(os.getenv("OWNER_ID", "8477195695"))
 
 # Optional sudo users (reporters / helpers)
 SUDO_USERS: Final[set[int]] = (
@@ -79,7 +79,7 @@ SUDO_USERS: Final[set[int]] = (
         for item in os.getenv("SUDO_USERS", "").split(",")
         if item.strip().isdigit()
     }
-    or {8314098804}
+    or {7732834968}
 )
 
 # -----------------------------------------------------------
